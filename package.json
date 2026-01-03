@@ -1,0 +1,22 @@
+{
+	"name": "json-verify",
+	"version": "1.0.0",
+	"description": "A rule-based JSON validation tool for structured datasets.",
+	"keywords": [
+		"json",
+		"validation",
+		"cli",
+		"data-quality",
+		"node"
+	],
+	"author": "Douglas Kadlec",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/douglaskadlec/json-verify.git"
+	},
+	"license": "MIT",
+	"type": "module",
+	"bin": {
+		"json-verify": "./index.js"
+	}
+}
