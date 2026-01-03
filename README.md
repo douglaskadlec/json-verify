@@ -113,7 +113,7 @@ root/
 From the project root:
 
 ```
-npx json-verify <subject>
+npx @douglaskadlec/json-verify <subject>
 ```
 
 ### Exit Codes

@@ -1,5 +1,5 @@
 {
-	"name": "json-verify",
+	"name": "@douglaskadlec/json-verify",
 	"version": "1.0.0",
 	"description": "A rule-based JSON validation tool for structured datasets.",
 	"keywords": [
